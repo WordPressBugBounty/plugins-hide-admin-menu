@@ -5,7 +5,7 @@ Tags: menu hide, admin menu hide, admin menu show, admin menu plugin, user role
 Requires at least: 4.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.5
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -34,6 +34,18 @@ Hide Admin Menu helps you keep the WordPress dashboard focused. Tick the menu it
 **Important:** This plugin hides menu links only. It does not block direct access to admin pages. To restrict access, use WordPress role capabilities together with this plugin.
 
 Watch the video tutorial: https://www.youtube.com/watch?v=LiXcE6aEvdI
+
+**Pro Version**
+
+Looking for more control over your WordPress admin menu? Upgrade to **Hide Admin Menu Pro** (starting at $19/year):
+
+* Drag & drop to reorder sidebar and top admin bar menu items
+* Rename any sidebar or top bar menu item
+* Export and import menu configurations across sites
+* Priority email and chat support
+
+[Upgrade to Hide Admin Menu Pro](https://checkout.freemius.com/plugin/46418/plan/81811/)
+
 
 == Installation ==
 
@@ -66,6 +78,12 @@ Yes. Each role has its own list of hidden menu items.
 1. The Hide Menu settings page, where you choose the menu items to hide for each role.
 
 == Changelog ==
+
+= 1.2.0 =
+* Integrated Freemius SDK for opt-in insights, active installation analytics, and 1-click Pro upgrades.
+* Updated compatibility for latest WordPress versions.
+* Cleaned author metadata.
+
 
 = 1.1.5 =
 * Redesigned the settings page with clearer cards, role columns and a sticky save bar.
@@ -118,6 +136,9 @@ Yes. Each role has its own list of hidden menu items.
 * Fixed the site health error.
 
 == Upgrade Notice ==
+
+= 1.2.0 =
+Added Freemius analytics and seamless upgrade path to Pro. Recommended for all users.
 
 = 1.1.5 =
 New settings page design, security fixes for the Reset button, and fixes for top bar menus. Recommended for all users.
